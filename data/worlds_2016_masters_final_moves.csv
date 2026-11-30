@@ -1,0 +1,74 @@
+game,turn,player,pokemon,action,move,target,outcome
+1,1,Wolfe Glick,Rayquaza,Switch,,Raichu,Raichu comes in
+1,1,Wolfe Glick,Kyogre,Move,Water Spout,Both opposing Pokemon,Hits Gengar and Kyogre; Gengar survives
+1,1,Jonathan Evans,Gengar,Move,Sludge Bomb,Wolfe's Kyogre,Mega Evolves; damages Kyogre
+1,1,Jonathan Evans,Kyogre,Move,Thunder,Wolfe's Kyogre,Redirected to Raichu by Lightning Rod; Raichu Sp. Atk +1
+1,2,Wolfe Glick,Raichu,Move,Fake Out,Jonathan's Groudon,Chip damage on the Groudon switching in
+1,2,Wolfe Glick,Kyogre,Move,Ice Beam,Jonathan's Gengar,Blocked by Protect
+1,2,Jonathan Evans,Gengar,Move,Protect,Self,Blocks Ice Beam
+1,2,Jonathan Evans,Kyogre,Switch,,Groudon,Groudon comes in; sun goes up
+1,3,Wolfe Glick,Raichu,Move,Endeavor,Jonathan's Kyogre,Hits Kyogre as it switches in; little damage
+1,3,Wolfe Glick,Kyogre,Move,Protect,Self,Nothing to block
+1,3,Jonathan Evans,Gengar,Switch,,Bronzong,Bronzong comes in
+1,3,Jonathan Evans,Groudon,Switch,,Kyogre,Kyogre comes in; sun ends
+1,4,Wolfe Glick,Raichu,Move,Volt Switch,Jonathan's Bronzong,Heavy damage; Raichu swaps to Hitmontop (Intimidate)
+1,4,Wolfe Glick,Kyogre,Move,Water Spout,Both opposing Pokemon,Bronzong survives on 8 HP
+1,4,Jonathan Evans,Kyogre,Move,Origin Pulse,Both opposing Pokemon,Hitmontop left in red; Eject Button brings in Rayquaza; Wolfe's Kyogre also hit
+1,4,Jonathan Evans,Bronzong,Move,Trick Room,Field,Trick Room goes up
+1,5,Wolfe Glick,Rayquaza,Move,Protect,Self,Blocks Gyro Ball
+1,5,Wolfe Glick,Kyogre,Switch,,Raichu,Raichu comes in
+1,5,Jonathan Evans,Bronzong,Move,Gyro Ball,Wolfe's Rayquaza,Blocked by Protect
+1,5,Jonathan Evans,Kyogre,Move,Thunder,Wolfe's Kyogre slot,Absorbed by Raichu's Lightning Rod; Raichu Sp. Atk +1 again
+1,6,Wolfe Glick,Rayquaza,Move,Swords Dance,Self,Attack +2
+1,6,Wolfe Glick,Raichu,Move,Fake Out,Jonathan's Kyogre,Blocked by Protect
+1,6,Jonathan Evans,Bronzong,Switch,,Groudon,Groudon comes in
+1,6,Jonathan Evans,Kyogre,Move,Protect,Self,Blocks Fake Out
+1,7,Wolfe Glick,Rayquaza,Move,Extreme Speed,Jonathan's Kyogre,KOs Kyogre
+1,7,Wolfe Glick,Raichu,Not shown,,,KO'd before it moved; Hitmontop replaces it (Intimidate)
+1,7,Jonathan Evans,Groudon,Move,Precipice Blades,Both opposing Pokemon,KOs Raichu; Rayquaza is immune
+1,7,Jonathan Evans,Kyogre,Move (never executed),Ice Beam,Not shown,KO'd before it moved; move is from Jonathan's own report; Gengar replaces it
+1,8,Wolfe Glick,Rayquaza,Move,Dragon Ascent,Jonathan's Gengar slot,Mega Evolves; KOs Bronzong as it switches in; Trick Room ends this turn
+1,8,Wolfe Glick,Hitmontop,Move,Fake Out,Jonathan's Groudon,Groudon flinches
+1,8,Jonathan Evans,Groudon,Not shown,,,Flinched; an attack was chosen but never shown
+1,8,Jonathan Evans,Gengar,Switch,,Bronzong,Bronzong comes in and is KO'd; Gengar comes back
+1,9,Wolfe Glick,Rayquaza,Move,Dragon Ascent,Jonathan's Gengar,KOs Gengar
+1,9,Wolfe Glick,Hitmontop,Move,Wide Guard,Wolfe's side,Nothing to block
+1,9,Jonathan Evans,Groudon,Move,Protect,Self,Nothing targeted it
+1,9,Jonathan Evans,Gengar,Move,Will-O-Wisp,Wolfe's Rayquaza,Burns Rayquaza
+1,10,Wolfe Glick,Rayquaza,Switch,,Kyogre,Kyogre comes in; heavy rain
+1,10,Wolfe Glick,Hitmontop,Move,Wide Guard,Wolfe's side,Blocks Eruption
+1,10,Jonathan Evans,Groudon,Move,Eruption,Both opposing Pokemon,Blocked by Wide Guard and fizzles in the rain; time runs out; Wolfe wins 3-1 on Pokemon left
+2,1,Wolfe Glick,Rayquaza,Switch,,Raichu,Raichu comes in
+2,1,Wolfe Glick,Kyogre,Move,Origin Pulse,Both opposing Pokemon,KOs Gengar; Groudon replaces it
+2,1,Jonathan Evans,Gengar,Move,Sludge Bomb,Wolfe's Kyogre,Mega Evolves; poisons Kyogre
+2,1,Jonathan Evans,Kyogre,Move,Origin Pulse,Both opposing Pokemon,Raichu survives a heavy hit
+2,2,Wolfe Glick,Raichu,Move,Endeavor,Jonathan's Kyogre,Kyogre takes a lot of damage
+2,2,Wolfe Glick,Kyogre,Switch,,Hitmontop,Hitmontop comes in (Intimidate)
+2,2,Jonathan Evans,Groudon,Switch,,Bronzong,Bronzong comes in; sun ends
+2,2,Jonathan Evans,Kyogre,Move,Origin Pulse,Both opposing Pokemon,KOs Raichu; Hitmontop to about 50%; Eject Button brings in Rayquaza; Wolfe's Kyogre replaces Raichu
+2,3,Wolfe Glick,Kyogre,Switch,,Hitmontop,Hitmontop comes in (Intimidate)
+2,3,Wolfe Glick,Rayquaza,Move,Dragon Ascent,Jonathan's Kyogre,KOs Kyogre; no Mega Evolution yet
+2,3,Jonathan Evans,Bronzong,Move,Trick Room,Field,Trick Room goes up
+2,3,Jonathan Evans,Kyogre,Move (never executed),Ice Beam,Not shown,KO'd before it moved; move is from Jonathan's own report (he says "I think"); Groudon replaces it
+2,4,Wolfe Glick,Hitmontop,Move,Fake Out,Jonathan's Bronzong,Bronzong flinches
+2,4,Wolfe Glick,Rayquaza,Move,Swords Dance,Self,Mega Evolves; Attack +2
+2,4,Jonathan Evans,Bronzong,Move (never executed),Gyro Ball,Wolfe's Rayquaza,Flinched; move is from Jonathan's own report
+2,4,Jonathan Evans,Groudon,Move,Protect,Self,Nothing targeted it
+2,5,Wolfe Glick,Hitmontop,Switch,,Kyogre,Kyogre comes in
+2,5,Wolfe Glick,Rayquaza,Move,Dragon Ascent,Jonathan's Groudon,Groudon survives on 13 HP
+2,5,Jonathan Evans,Bronzong,Move,Gyro Ball,Wolfe's Rayquaza,Damages Rayquaza; no KO
+2,5,Jonathan Evans,Groudon,Move,Precipice Blades,Both opposing Pokemon,Misses Kyogre; Rayquaza is immune
+2,6,Wolfe Glick,Kyogre,Switch,,Hitmontop,Hitmontop comes in (Intimidate)
+2,6,Wolfe Glick,Rayquaza,Move,Extreme Speed,Jonathan's Groudon,Blocked by Protect
+2,6,Jonathan Evans,Bronzong,Move,Gyro Ball,Wolfe's Rayquaza,Damages Rayquaza; no KO
+2,6,Jonathan Evans,Groudon,Move,Protect,Self,Blocks Extreme Speed
+2,7,Wolfe Glick,Hitmontop,Move,Fake Out,Jonathan's Bronzong,Bronzong flinches
+2,7,Wolfe Glick,Rayquaza,Move,Extreme Speed,Jonathan's Groudon,KOs Groudon
+2,7,Jonathan Evans,Bronzong,Not shown,,,Flinched; Trick Room ends this turn
+2,7,Jonathan Evans,Groudon,Move,Protect,Self,Second Protect in a row fails
+2,8,Wolfe Glick,Rayquaza,Move,Dragon Ascent,Jonathan's Bronzong,Bronzong survives
+2,8,Wolfe Glick,Hitmontop,Move,Close Combat,Jonathan's Bronzong,Bronzong survives on a sliver
+2,8,Jonathan Evans,Bronzong,Move,Gyro Ball,Wolfe's Rayquaza,KOs Rayquaza; Kyogre replaces it
+2,9,Wolfe Glick,Kyogre,Move,Water Spout,Jonathan's Bronzong,KOs Bronzong; Wolfe wins the match 2-0
+2,9,Wolfe Glick,Hitmontop,Not shown,,,Game ended before it moved
+2,9,Jonathan Evans,Bronzong,Not shown,,,KO'd before it moved
