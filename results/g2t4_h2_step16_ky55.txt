@@ -1,0 +1,21 @@
+G2 T4, horizon 2 turns, HP step 16, Hitmontop 50%, Kyogre 55.0% (estimates)
+solved 1 states in 189.3s (double oracle); root game 20x55
+
+Evans' equilibrium win probability V = 0.0023
+Evans' optimal mix:
+  0.013  Gyro Ball@0 + Eruption
+  0.014  Gyro Ball@0 + Precipice Blades
+  0.973  Gyro Ball@0 + Protect
+Wolfe's optimal mix:
+  0.990  Fake Out@1 + ->Kyogre-Primal
+  0.005  Close Combat@0 + Extreme Speed@1
+  0.005  ->Kyogre-Primal + Dragon Ascent@1
+
+Claim 4 (rows: Evans' options; 'guarantee' = worst case over all Wolfe replies):
+  played  Gyro Ball@1 + Protect            vs Wolfe's actual: 0.0000   guarantee: 0.0000   vs Wolfe's eq. mix: 0.0001
+  claimed Gyro Ball@1 + Eruption           vs Wolfe's actual: 0.2494   guarantee: 0.0000   vs Wolfe's eq. mix: 0.0017
+  (equilibrium value 0.0023; a row's loss is V minus its guarantee)
+
+Best reply to Wolfe's actual move: Gyro Ball@0 + Eruption = 0.2494
+  played  l_E = 0.0022   r = 0.2494
+  claimed l_E = 0.0006   r = 0.0000

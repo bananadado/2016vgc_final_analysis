@@ -1,0 +1,282 @@
+{
+  "_sources": {
+    "wolfe": "https://limitlessvgc.com/teams/1 (1st Place, Worlds 2016)",
+    "evans": "https://limitlessvgc.com/teams/212 and Evans' report 'The Battle is Over' (Smogon, Oct 2016), Day 2 sets",
+    "_note": "Evans' report says his day-2 Manectric actually had 160 SpA, not 168; irrelevant to the final (Manectric not brought). Primal/Mega forms are given as the in-battle species; the 'item' and base ability are what is on the cartridge."
+  },
+  "wolfe": {
+    "Rayquaza-Mega": {
+      "item": "Focus Sash",
+      "ability": "Delta Stream",
+      "baseAbility": "Air Lock",
+      "nature": "Jolly",
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "moves": [
+        "Dragon Ascent",
+        "Protect",
+        "Swords Dance",
+        "Extreme Speed"
+      ]
+    },
+    "Kyogre-Primal": {
+      "item": "Blue Orb",
+      "ability": "Primordial Sea",
+      "nature": "Modest",
+      "evs": {
+        "hp": 204,
+        "atk": 0,
+        "def": 204,
+        "spa": 44,
+        "spd": 4,
+        "spe": 52
+      },
+      "moves": [
+        "Origin Pulse",
+        "Ice Beam",
+        "Water Spout",
+        "Protect"
+      ]
+    },
+    "Gengar-Mega": {
+      "item": "Gengarite",
+      "ability": "Shadow Tag",
+      "nature": "Timid",
+      "evs": {
+        "hp": 92,
+        "atk": 0,
+        "def": 20,
+        "spa": 172,
+        "spd": 4,
+        "spe": 220
+      },
+      "moves": [
+        "Protect",
+        "Taunt",
+        "Sludge Bomb",
+        "Will-O-Wisp"
+      ]
+    },
+    "Hitmontop": {
+      "item": "Eject Button",
+      "ability": "Intimidate",
+      "nature": "Adamant",
+      "evs": {
+        "hp": 252,
+        "atk": 132,
+        "def": 76,
+        "spa": 0,
+        "spd": 44,
+        "spe": 4
+      },
+      "moves": [
+        "Wide Guard",
+        "Fake Out",
+        "Close Combat",
+        "Feint"
+      ]
+    },
+    "Raichu": {
+      "item": "Assault Vest",
+      "ability": "Lightning Rod",
+      "nature": "Timid",
+      "evs": {
+        "hp": 36,
+        "atk": 0,
+        "def": 204,
+        "spa": 20,
+        "spd": 68,
+        "spe": 180
+      },
+      "moves": [
+        "Fake Out",
+        "Volt Switch",
+        "Endeavor",
+        "Nuzzle"
+      ]
+    },
+    "Bronzong": {
+      "item": "Lum Berry",
+      "ability": "Levitate",
+      "nature": "Sassy",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 68,
+        "spa": 0,
+        "spd": 188,
+        "spe": 0
+      },
+      "moves": [
+        "Safeguard",
+        "Gyro Ball",
+        "Skill Swap",
+        "Trick Room"
+      ]
+    }
+  },
+  "evans": {
+    "Gengar-Mega": {
+      "item": "Gengarite",
+      "ability": "Shadow Tag",
+      "nature": "Timid",
+      "evs": {
+        "hp": 76,
+        "atk": 0,
+        "def": 240,
+        "spa": 0,
+        "spd": 4,
+        "spe": 188
+      },
+      "ivs": {
+        "atk": 0,
+        "def": 30,
+        "spa": 30
+      },
+      "moves": [
+        "Sludge Bomb",
+        "Will-O-Wisp",
+        "Hidden Power Water",
+        "Protect"
+      ]
+    },
+    "Kyogre-Primal": {
+      "item": "Blue Orb",
+      "ability": "Primordial Sea",
+      "nature": "Modest",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 4,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "atk": 0,
+        "spe": 0
+      },
+      "moves": [
+        "Origin Pulse",
+        "Ice Beam",
+        "Thunder",
+        "Protect"
+      ]
+    },
+    "Bronzong": {
+      "item": "Lum Berry",
+      "ability": "Levitate",
+      "nature": "Relaxed",
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 188,
+        "spa": 0,
+        "spd": 68,
+        "spe": 0
+      },
+      "ivs": {
+        "spe": 4
+      },
+      "moves": [
+        "Gyro Ball",
+        "Trick Room",
+        "Skill Swap",
+        "Safeguard"
+      ]
+    },
+    "Groudon-Primal": {
+      "item": "Red Orb",
+      "ability": "Desolate Land",
+      "nature": "Quiet",
+      "evs": {
+        "hp": 188,
+        "atk": 44,
+        "def": 0,
+        "spa": 156,
+        "spd": 68,
+        "spe": 52
+      },
+      "moves": [
+        "Eruption",
+        "Precipice Blades",
+        "Fire Punch",
+        "Protect"
+      ]
+    },
+    "Manectric-Mega": {
+      "item": "Manectite",
+      "ability": "Intimidate",
+      "nature": "Timid",
+      "evs": {
+        "hp": 36,
+        "atk": 0,
+        "def": 80,
+        "spa": 168,
+        "spd": 4,
+        "spe": 220
+      },
+      "ivs": {
+        "atk": 0,
+        "def": 30,
+        "spa": 30
+      },
+      "moves": [
+        "Volt Switch",
+        "Thunder",
+        "Hidden Power Water",
+        "Protect"
+      ]
+    },
+    "Talonflame": {
+      "item": "Chesto Berry",
+      "ability": "Gale Wings",
+      "nature": "Jolly",
+      "evs": {
+        "hp": 252,
+        "atk": 108,
+        "def": 76,
+        "spa": 0,
+        "spd": 20,
+        "spe": 52
+      },
+      "moves": [
+        "Brave Bird",
+        "Taunt",
+        "Tailwind",
+        "Will-O-Wisp"
+      ]
+    },
+    "Gengar-Mega (alt spread)": {
+      "_note": "Hypothetical spread Evans says he could have run (156 HP / 160 Def, with Speed lowered to only outspeed Salamence). Only HP and SpD are stated; the Speed value here is a placeholder and does not affect any special-damage calc.",
+      "item": "Gengarite",
+      "ability": "Shadow Tag",
+      "nature": "Timid",
+      "evs": {
+        "hp": 156,
+        "atk": 0,
+        "def": 160,
+        "spa": 0,
+        "spd": 4,
+        "spe": 188
+      },
+      "ivs": {
+        "atk": 0,
+        "def": 30,
+        "spa": 30
+      },
+      "moves": [
+        "Sludge Bomb",
+        "Will-O-Wisp",
+        "Hidden Power Water",
+        "Protect"
+      ]
+    }
+  }
+}

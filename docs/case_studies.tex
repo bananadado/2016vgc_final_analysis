@@ -1,0 +1,353 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlist{itemsep=1pt,topsep=3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\val}{\operatorname{val}}
+\newcommand{\pending}{\textcolor{red}{\textbf{still running}}}
+
+\title{\textbf{Case Study 2: Exact endgames --- results}}
+\author{Akash Siva \quad (update for Leo, Abbas and Harsh)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section{Summary}
+
+We solved three real endgame positions exactly: both players play perfectly, and every damage roll, critical
+hit and accuracy check is accounted for. All numbers are \textbf{Evans' probability of winning}.
+
+\begin{table}[h]
+\centering
+\caption{Results at a glance.}
+\label{tab:summary}
+\begin{tabular}{llll}
+\toprule
+Position & Best possible for Evans & Evans' actual move & In hindsight\\ \midrule
+G1 T9 & 0\% & not a mistake & missed an 11\% chance\\
+G1 T8 & 0\% & not a mistake & ---\\
+G2 T4 (claim 4) & 0--0.2\% & not a mistake & missed a 22--25\% chance\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\begin{enumerate}
+  \item \textbf{Game 1 was already lost by turn 8.} The clock ran out after turn 10 and Glick won on Pok\'emon
+        remaining. From turn 8 on, Glick had a way to win on time whatever Evans did.
+  \item \textbf{Claim 4 (``Eruption would have won'') is only partly true.} Against what Glick actually
+        played, Eruption was the best move, but it gives about a \textbf{22\%} chance, not a win. Against a
+        Glick playing perfectly, Protect and Eruption are equally good (both 0\%), so Protect was not a mistake.
+\end{enumerate}
+
+\section{How to read the numbers}
+
+For each position we report the two measures from Section 3.8 of the draft:
+\begin{itemize}
+  \item \textbf{Mistake or not}, $\ell_E(a)=V_t-(M_t\beta_t^*)_a$: does the move do as well as the best
+        strategy against a perfect opponent? $\ell_E=0$ means it was not a mistake.
+  \item \textbf{Hindsight}, $r(a_t)=\max_a M_t[a,b_t]-M_t[a_t,b_t]$: knowing what Glick actually did, how much
+        better could Evans have done? $r=0.22$ means the best alternative was worth 22 percentage points more.
+\end{itemize}
+A move can be right in the moment and still bad in hindsight; this is the ``decisions vs dice'' distinction.
+
+\textbf{Why ``best possible'' can be 0\% while hindsight is 22\%.} ``Best possible'' assumes Glick plays
+\emph{his} best move. ``Hindsight'' uses the move he actually played. In Game 2 turn 4, Glick's best move was
+Fake Out on Groudon (stopping Eruption) + Dragon Ascent on Bronzong, which holds Evans to 0\% whatever he does.
+Glick actually used Fake Out on Bronzong + Swords Dance, which left Groudon free to Eruption: worth 22\%. So the
+gap is an opening that \emph{Glick} gave; Evans could not have known it was coming, since moves are
+simultaneous.
+
+\section{Game 1, turn 9 (2 turns left on the clock)}
+
+\textbf{Board.} Evans: Groudon, Mega Gengar (very low HP). Glick: Mega Rayquaza ($+2$ Attack), Hitmontop,
+and Kyogre in the back. Evans is down 2 Pok\'emon to 3.
+
+\textbf{What happened.} Evans: Groudon Protect + Gengar Will-O-Wisp. Glick: Dragon Ascent on Gengar +
+Wide Guard.
+
+\textbf{Result.}
+\begin{itemize}
+  \item Best possible for Evans: \textbf{0\%}. To win on time he needs more Pok\'emon than Glick after two
+        turns, i.e.\ two KOs without losing one, and Glick can always stop that.
+  \item Evans' move: not a mistake ($\ell_E=0$).
+  \item Hindsight: against Glick's actual move, Fire Punch on Hitmontop + Sludge Bomb on Rayquaza would have
+        given \textbf{10.7\%}; Evans' move gave 0\% ($r=0.107$).
+\end{itemize}
+
+\section{Game 1, turn 8 (3 turns left on the clock)}
+
+\textbf{Board.} 3 vs 3. Evans: Groudon, Mega Gengar (very low HP), Bronzong in the back (8 HP).
+Glick: Rayquaza ($+2$ Attack, Mega Evolves this turn), Hitmontop, Kyogre in the back.
+
+\textbf{What happened.} Evans switched Gengar out to Bronzong, which was KO'd by Dragon Ascent; Groudon was
+flinched by Fake Out. Evans fell to 2 vs 3.
+
+\textbf{Result.}
+\begin{itemize}
+  \item Best possible for Evans: \textbf{0\%}.
+  \item The switch to Bronzong was not a mistake: every option gives 0\%.
+  \item So \textbf{Game 1 was decided before turn 8}: from here Glick could always win on time.
+\end{itemize}
+
+\section{Game 2, turn 4 (claim 4)}
+
+\textbf{Board.} Evans: Bronzong, Groudon, nothing in the back. Glick: Hitmontop, Mega Rayquaza, Kyogre in the
+back (poisoned). Trick Room up.
+
+\textbf{What happened.} Evans: Gyro Ball on Rayquaza + Groudon Protect. Glick: Fake Out on Bronzong +
+Swords Dance.
+
+\begin{table}[h]
+\centering
+\caption{Claim 4, looking 2 turns ahead.}
+\label{tab:claim4}
+\begin{tabular}{lccc}
+\toprule
+Evans' option & vs Glick's actual move & Mistake? ($\ell_E$) & Hindsight loss ($r$)\\ \midrule
+Protect (played) & 0\% & no (0) & 0.22\\
+Eruption (Evans' claim) & 22\% & no (0) & 0\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+  \item Eruption was the best reply to what Glick did, but only a 22\% chance (Table~\ref{tab:claim4}).
+  \item Horizon effect: scoring the cut-off by the time-out rule ignores set-up that pays off later, so it
+        undervalues Swords Dance (the $+2$ Attack is what later left Groudon on 13 HP and let Extreme Speed KO it).
+        Consistent with this, Swords Dance ranks tied-worst of Rayquaza's options at a 1-turn cut-off but mid-table
+        at 2 turns. The opening Glick gave came mainly from Fake Out's target (Bronzong, not Groudon): with Fake Out
+        on Bronzong every Rayquaza option concedes 13--26\%, whereas Fake Out on Groudon concedes 0\%.
+  \item Robustness: with more precise HP tracking the numbers become 0\% best possible and 24.5\% for Eruption;
+        with Glick's Kyogre at 55\% instead of 60\%, 0.2\% and 24.9\%. The conclusions do not change.
+  \item Against a perfect Glick both give 0\%, so Protect was not a mistake.
+  \item Caveat: this game ended by KO, not the clock, so ``2 turns ahead'' is our cut-off: after 2 turns we let
+        the time-out rule decide. A 3-turn version ran out of memory on a laptop, so it is not included.
+\end{itemize}
+
+\textbf{Where the 22\% comes from.} It is not a heuristic: it is computed exactly by backward induction.
+\begin{enumerate}
+  \item \emph{Turn 1} (Gyro Ball + Eruption vs Fake Out + Swords Dance). In every damage-roll outcome
+        Hitmontop is KO'd and Rayquaza survives on 32--96 HP; Kyogre comes in. It is now 2 vs 2, and Evans is
+        ahead on HP\% ($359/725=49.5\%$ vs $224/679=33\%$).
+  \item \emph{Turn 2} (the last before the cut-off). If nothing faints, Evans wins on HP\%, so Glick must go for
+        a KO and Evans must avoid one: a genuine guessing game. The LP gives Evans Protect 70\% / Precipice
+        Blades 30\%, and Glick Origin Pulse + Dragon Ascent on Bronzong 78\% / Water Spout + Dragon Ascent 22\%.
+        Its value is 17--18\% if Rayquaza has 80--96 HP left, and 95\% if it has 64 or less.
+  \item \emph{Average over turn 1's dice}:
+        \[ 0.703\times0.173 + 0.234\times0.183 + 0.063\times0.947 = 0.223. \]
+\end{enumerate}
+The one approximation is the cut-off itself: ``Evans wins'' in turn 2 means ``wins on HP\% because we stop
+after 2 turns''. In the real game play would have continued, so the true chance after Eruption could be higher
+or lower than 22\%.
+
+\section{Sanity check}
+
+A made-up 1v1 (Groudon vs Rayquaza) where the answer can be worked out by hand. Groudon's only hope is to
+Protect until the clock runs out, and consecutive Protects succeed with chance $1,\tfrac13,\tfrac19,\dots$, so
+with $N$ turns left his chance is
+\[ v = 3^{-N(N-1)/2} = 100\%,\ 33\%,\ 3.7\%,\ 0.14\% \quad (N=1,2,3,4). \]
+The solver gets exactly these numbers.
+
+\section{Method}
+
+The solver has three layers: a \emph{turn engine} that works out every way one turn can play out and how
+likely each is; \emph{backward induction}, which links turns together; and a \emph{linear program}, which solves
+the matrix game at each position. This section goes through each layer in order.
+
+\subsection{What a position is}
+
+A position (state) $s$ records everything that can change during the battle and affects what happens next:
+\begin{itemize}
+  \item for each of the up to four Pok\'emon still alive: which slot it is in (or the bench), current HP, stat
+        stages (Attack, Defence, Sp.\ Atk, Sp.\ Def, Speed, each $-6$ to $+6$), status (burn, poison, paralysis,
+        freeze), whether it still holds a one-use item (Focus Sash, Lum Berry), its consecutive-Protect count, and
+        whether Fake Out is still allowed (first turn after coming in);
+  \item the field: weather (sun, rain, Delta Stream), Trick Room turns left, Safeguard turns left on each side;
+  \item the number of turns left before the time-out rule, and the phase (choosing moves, or choosing a
+        replacement after a faint).
+\end{itemize}
+Everything else (species, stats, natures, EVs, items, abilities, movesets) is fixed from the team sheets and
+is used only to compute damage. Two positions with identical records are the same state, which is what lets
+the solver reuse work (Section~\ref{sec:bi}).
+
+\subsection{What a move choice is}
+
+For each active Pok\'emon the options are: each of its moves, with a separate option for each target if the
+move hits one target (e.g.\ ``Gyro Ball $\to$ Rayquaza'' and ``Gyro Ball $\to$ Hitmontop''); spread moves,
+self-targeting moves and Protect once each; and a switch to each benched Pok\'emon. Fake Out is only offered on
+a Pok\'emon's first turn in. A player's action is one option for each of their two Pok\'emon (both switching to
+the same benched Pok\'emon is excluded). This gives the matrix sizes in Table~\ref{tab:sizes}.
+
+\begin{table}[h]
+\centering
+\caption{Size of the first-turn matrix game in each position.}
+\label{tab:sizes}
+\begin{tabular}{lccc}
+\toprule
+Position & Evans' actions (rows) & Glick's actions (columns) & entries\\ \midrule
+G1 T9 & 35 & 41 & 1{,}435\\
+G1 T8 & 47 & 55 & 2{,}585\\
+G2 T4 & 20 & 55 & 1{,}100\\ \bottomrule
+\end{tabular}
+\end{table}
+
+After a faint, if a player has a real choice of replacement, there is an extra mini-stage in which both players
+choose simultaneously who comes in (another, small, matrix game).
+
+\subsection{One turn: computing $p(s'\mid s,a,b)$}
+
+Given a position and both players' choices, the turn engine lists every possible outcome with its exact
+probability. It follows the Gen 6 rules (checked against the Pok\'emon Showdown simulator source):
+\begin{enumerate}
+  \item \textbf{Switches} happen first (faster Pok\'emon first). Entry effects apply: Intimidate lowers both
+        opponents' Attack by one stage; Primal Groudon/Kyogre and Mega Rayquaza set their weather.
+  \item \textbf{Move order}: by priority bracket (Protect $+4$, Fake Out and Wide Guard $+3$, Extreme Speed and
+        Feint $+2$, most moves $0$, Trick Room $-7$), then by Speed within a bracket (reversed under Trick Room).
+        Speed ties are split 50/50 into two branches.
+  \item \textbf{Each move, in order}, branches on its random events:
+        \begin{itemize}
+          \item whether the user can act (flinched by Fake Out; 25\% fully paralysed; frozen with 20\% thaw);
+          \item Protect works with probability $(1/3)^k$ after $k$ consecutive successes;
+          \item accuracy (e.g.\ Origin Pulse 85\%); a miss leaves the target unchanged;
+          \item damage: 16 equally likely rolls, plus a $1/16$ critical hit with its own 16 rolls, all taken
+                from the Showdown damage calculator [4]:
+                \[ P(D=d)=(1-q)\,\mathbf 1[d=0]+\frac{q}{16}\Big(\tfrac{15}{16}N_{\text{norm}}(d)+\tfrac1{16}N_{\text{crit}}(d)\Big), \]
+                where $q$ is the accuracy and $N(d)$ counts the rolls giving damage $d$;
+          \item Focus Sash (survive on 1 HP from full), secondary effects (e.g.\ Sludge Bomb 30\% poison),
+                Dragon Ascent / Close Combat stat drops, Wide Guard blocking spread moves.
+        \end{itemize}
+        A spread move's damage on each target is computed from the position before it hit, as in the game.
+  \item \textbf{End of turn}: poison and burn take $1/8$ of max HP; Protect counters, Trick Room and Safeguard
+        count down; turns left decreases by one; fainted Pok\'emon are replaced.
+\end{enumerate}
+Each path through these branches is a sequence of independent random events, so its probability is the product
+of their probabilities. Paths that end in the same position are merged and their probabilities added; the
+result is the list of $(s', p(s'\mid s,a,b))$, which sums to 1 (the code checks this).
+
+\subsection{How a position ends}
+
+A position is terminal if one side has no Pok\'emon left ($v=1$ if Glick is wiped out, $0$ if Evans is), or if
+no turns are left. Then the 2016 time-out rule decides, in order:
+\begin{enumerate}
+  \item more Pok\'emon remaining wins;
+  \item otherwise, higher $\dfrac{\text{current HP of remaining Pok\'emon}}{\text{max HP of all four brought}}$ wins;
+  \item otherwise, more total HP wins;
+  \item otherwise it is a tie, scored $\tfrac12$.
+\end{enumerate}
+
+\subsection{Backward induction}
+\label{sec:bi}
+
+The value of a position is computed by a recursive function with a memo table:
+\begin{enumerate}
+  \item \textsc{Value}$(s)$: if $s$ has been solved before, return the stored answer.
+  \item If $s$ is terminal, return its payoff (previous subsection).
+  \item Otherwise, for each pair $(a,b)$ that is needed, compute the matrix entry
+        \[ M_s[a,b]=\sum_{s'} p(s'\mid s,a,b)\;\textsc{Value}(s'). \]
+  \item Solve the matrix game $M_s$ by linear programming (next subsection), giving $v(s)=\val(M_s)$ and the
+        optimal mixed strategies $\alpha^*(s)$, $\beta^*(s)$.
+  \item Store and return them.
+\end{enumerate}
+Every turn decreases the turns-left counter, so the recursion always reaches terminal positions and stops
+(the code raises an error if it ever revisits a position on the current path). Many move sequences lead to the
+same position, and the memo table means each is solved only once: e.g.\ G1 T9 has 129{,}612 distinct positions.
+
+\textbf{Why this gives the right answer.} By induction on the turns left: at terminal positions the value is
+the payoff. Suppose every position with $t-1$ turns left has value $v(s')$, which each player can guarantee.
+At a position with $t$ turns left, if Evans plays $\alpha^*(s)$ now and optimally afterwards, then against any
+Glick strategy his expected payoff is at least $\sum_b\beta_b(\alpha^{*\top}M_s)_b\ge\val(M_s)$ by linearity of
+expectation; symmetrically Glick can hold him to at most $\val(M_s)$. So $v(s)=\val(M_s)$, and playing the
+stored optimal strategies at every position is a subgame-perfect equilibrium. This is backward induction
+(lecture notes \S8.2) with each decision node replaced by a simultaneous-move matrix game, an idea due to
+Shapley [1].
+
+\subsection{Solving each matrix game by linear programming}
+
+For an $m\times n$ matrix $M$ (Evans' rows, Glick's columns), Evans' optimal strategy solves
+\[
+\begin{aligned}
+  \max_{\alpha_1,\dots,\alpha_m,\,v}\quad & v\\
+  \text{subject to}\quad & \alpha_1M[1,b]+\dots+\alpha_mM[m,b]\ \ge\ v \qquad\text{for each column } b,\\
+  & \alpha_1+\dots+\alpha_m=1,\qquad \alpha_a\ge0,\qquad v\ \text{free}.
+\end{aligned}
+\]
+In words: choose a mix $\alpha$ and a number $v$ such that the mix earns at least $v$ against every one of
+Glick's pure moves, and make $v$ as large as possible. Earning at least $v$ against every pure move means
+earning at least $v$ against every mixed one (it is an average of them), so the optimum is exactly
+$\max_\alpha\min_\beta\alpha^{\top}M\beta$. This has $m+1$ variables, $n$ inequality constraints and one
+equality.
+
+Glick's strategy comes from the same LP applied to $-M^{\top}$ (he maximises Evans' loss). By the minimax
+theorem (lecture notes, Thm 4.29), equivalently LP duality, both optimal values equal $\val(M)$. We solve both
+with the HiGHS solver (\texttt{scipy.optimize.linprog}) and stop with an error if they differ by more than
+$10^{-6}$, which checks every solve.
+
+\subsection{Not building the whole matrix: double oracle}
+
+Each matrix entry needs the values of all the positions it leads to, so filling a $47\times55$ matrix is
+expensive, and usually only a few actions matter. The double oracle method [5] avoids this:
+\begin{enumerate}
+  \item Start with one row and one column.
+  \item Solve the small matrix by LP, giving mixes $\alpha$ (over the rows so far) and $\beta$ (columns so far).
+  \item Check \emph{all} of Evans' actions against $\beta$ and all of Glick's against $\alpha$:
+        \[ \underline v=\min_b(\alpha^{\top}M)_b \ \le\ \val(M)\ \le\ \overline v=\max_a(M\beta)_a. \]
+  \item If some action does better than the small game's value, add the best one and go back to step 2.
+  \item When no action improves, $\underline v=\overline v$, so $\alpha$ and $\beta$ are optimal in the full
+        matrix. The code checks this equality to $10^{-6}$.
+\end{enumerate}
+Only the entries in the rows and columns actually used are computed in full.
+
+\subsection{Mistake and hindsight measures}
+
+From the solved first-turn matrix we report $\ell_E(a)=v(s)-(M_s\beta^*)_a$ (mistake) and
+$r(a_t)=\max_aM_s[a,b_t]-M_s[a_t,b_t]$ (hindsight). The second needs the whole column for Glick's actual move
+$b_t$, so the code computes $M_s[a,b_t]$ for every row $a$ after the main solve.
+
+\subsection{Speed}
+
+At the first turn, the positions that each matrix entry leads to are independent games, so they are solved in
+parallel on several CPU cores, each with its own memo table. This gave the same answers as the single-core
+version (checked on G2 T4) about four times faster.
+
+\subsection{Checks}
+
+\begin{itemize}
+  \item The damage model reproduces the calcs Evans quotes in his report (e.g.\ Origin Pulse on Mega Gengar:
+        136--162 damage, 68.8\% to KO on rolls).
+  \item The battle mechanics (Protect odds, Wide Guard, Fake Out, turn order, status) were checked line by line
+        against the Pok\'emon Showdown source and are covered by 45 automated tests.
+  \item The 1v1 sanity check (Section 6) matches its closed form exactly.
+\end{itemize}
+
+\section{Caveats}
+\begin{enumerate}
+  \item Some HP values are estimates from damage calcs (Gengar $\sim$8 HP, Hitmontop $\sim$30 HP, Glick's Kyogre
+        $\sim$48\% in G1 and $\sim$60\% in G2). These need checking against the VOD.
+  \item The Game 1 conclusions assume the players could see how many turns were left; worth checking the
+        on-screen clock on the VOD.
+  \item Skill Swap is not modelled, and both teams are assumed fully known.
+  \item Game 2 turn 4 uses a 2-turn cut-off scored by the time-out rule. This is a heuristic: it ignores stat
+        boosts and other long-term set-up, so it undervalues moves like Swords Dance. The Game 1 results do not
+        have this problem, because there the clock really did end the game.
+  \item To keep the computation feasible on a laptop, HP is tracked in rounded steps (coarse for G1 T8);
+        G1 T9 gave the same answer at two precisions.
+\end{enumerate}
+
+\section*{References}
+Numbered as in the report; [5] is new and would need adding there.
+\begin{enumerate}[label={[\arabic*]}]
+  \item L.\,S. Shapley. Stochastic games. \emph{Proceedings of the National Academy of Sciences}, 39(10):1095--1100, 1953.
+  \item S. Brzezicki. \emph{Introduction to Game Theory} (MATH60141/MATH70141), lecture notes, Imperial College London, 2026.
+  \item J. Evans. The Battle is Over. Smogon Forums, October 2016.
+  \item Smogon. \texttt{@smogon/calc}: the Pok\'emon Showdown damage calculator. \url{https://github.com/smogon/damage-calc}
+  \item H.\,B. McMahan, G.\,J. Gordon and A. Blum. Planning in the presence of cost functions controlled by an
+        adversary. \emph{Proceedings of ICML}, 2003.
+\end{enumerate}
+
+\end{document}

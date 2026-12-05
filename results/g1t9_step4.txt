@@ -1,0 +1,11 @@
+G1 T9, 2 turns to the clock, HP step 4, Gengar 8, Hitmontop 30, Kyogre 96 (estimates)
+solved 418522 states in 363.9s; root game 35x41
+
+Evans' equilibrium win probability V = 0.0000
+Evans's optimal mix:
+  1.000  Protect + Sludge Bomb@0
+Wolfe's optimal mix:
+  1.000  Dragon Ascent@0 + Feint@0
+
+Evans' rows against Wolfe's actual move (Dragon Ascent@1 + Wide Guard), and each row's guarantee:
+  Protect + Will-O-Wisp@0                       vs actual 0.0000   guarantee 0.0000   loss 0.0000

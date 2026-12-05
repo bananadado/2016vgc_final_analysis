@@ -1,0 +1,10 @@
+row,col,low,high,reasoning
+A: SB Kyogre + Thunder,X: Ray -> Raichu + Spout,,,
+A: SB Kyogre + Thunder,Y: Protect Ray + Spout,,,
+A: SB Kyogre + Thunder,Z: Ray attacks + Spout,,,
+B: SB Kyogre + Origin Pulse,X: Ray -> Raichu + Spout,,,
+B: SB Kyogre + Origin Pulse,Y: Protect Ray + Spout,,,
+B: SB Kyogre + Origin Pulse,Z: Ray attacks + Spout,,,
+C: SB Kyogre + switch to Groudon,X: Ray -> Raichu + Spout,,,
+C: SB Kyogre + switch to Groudon,Y: Protect Ray + Spout,,,
+C: SB Kyogre + switch to Groudon,Z: Ray attacks + Spout,,,
